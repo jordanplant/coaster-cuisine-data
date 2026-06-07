@@ -1,0 +1,637 @@
+{
+  "generatedAt": "2026-06-06T16:05:26.373Z",
+  "resortKey": "dlr",
+  "resortName": "Disneyland Resort (California)",
+  "restaurants": [
+    {
+      "id": "354546;entityType=restaurant",
+      "name": "Wetzel's Pretzels",
+      "hasMenu": true
+    },
+    {
+      "id": "17302464;entityType=restaurant",
+      "name": "Boudin Bread Cart",
+      "hasMenu": false
+    },
+    {
+      "id": "424962;entityType=restaurant",
+      "name": "Fairfax Market",
+      "hasMenu": true
+    },
+    {
+      "id": "354195;entityType=restaurant",
+      "name": "Cocina Cucamonga Mexican Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "16032481;entityType=restaurant",
+      "name": "Paradise Garden Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "18516125;entityType=restaurant",
+      "name": "Popcorn Carts",
+      "hasMenu": false
+    },
+    {
+      "id": "16032493;entityType=restaurant",
+      "name": "Boardwalk Pizza & Pasta",
+      "hasMenu": true
+    },
+    {
+      "id": "18516137;entityType=restaurant",
+      "name": "Fruit Carts",
+      "hasMenu": false
+    },
+    {
+      "id": "369084;entityType=restaurant",
+      "name": "Broken Spell Lounge",
+      "hasMenu": true
+    },
+    {
+      "id": "368880;entityType=restaurant",
+      "name": "Sonoma Terrace",
+      "hasMenu": true
+    },
+    {
+      "id": "412236444;entityType=restaurant",
+      "name": "Seoul Sister",
+      "hasMenu": true
+    },
+    {
+      "id": "354228;entityType=restaurant",
+      "name": "Troubadour Tavern",
+      "hasMenu": true
+    },
+    {
+      "id": "354171;entityType=restaurant",
+      "name": "Señor Buzz Churros",
+      "hasMenu": true
+    },
+    {
+      "id": "15527906;entityType=restaurant",
+      "name": "Magic Key Terrace - Magic Key Holder Dining",
+      "hasMenu": true
+    },
+    {
+      "id": "18606212;entityType=restaurant",
+      "name": "Lunar New Year Marketplaces",
+      "hasMenu": false
+    },
+    {
+      "id": "19624438;entityType=restaurant",
+      "name": "Pym Tasting Lab",
+      "hasMenu": true
+    },
+    {
+      "id": "354465;entityType=restaurant",
+      "name": "Stage Door Café",
+      "hasMenu": true
+    },
+    {
+      "id": "369650;entityType=restaurant",
+      "name": "In-Room Dining at Disney’s Grand Californian Hotel & Spa",
+      "hasMenu": true
+    },
+    {
+      "id": "412267575;entityType=restaurant",
+      "name": "Vista Parkside Market",
+      "hasMenu": true
+    },
+    {
+      "id": "19436152;entityType=restaurant",
+      "name": "Sip and Savor Pass",
+      "hasMenu": true
+    },
+    {
+      "id": "354378;entityType=restaurant",
+      "name": "Naples Ristorante e Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "368519;entityType=restaurant",
+      "name": "Bengal Barbecue",
+      "hasMenu": true
+    },
+    {
+      "id": "16027513;entityType=restaurant",
+      "name": "Trader Sam's Enchanted Tiki Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "16032494;entityType=restaurant",
+      "name": "Bayside Brews",
+      "hasMenu": true
+    },
+    {
+      "id": "412110513;entityType=restaurant",
+      "name": "Céntrico",
+      "hasMenu": true
+    },
+    {
+      "id": "354456;entityType=restaurant",
+      "name": "Royal Street Veranda",
+      "hasMenu": true
+    },
+    {
+      "id": "354273;entityType=restaurant",
+      "name": "Harbour Galley",
+      "hasMenu": true
+    },
+    {
+      "id": "19197204;entityType=restaurant",
+      "name": "The Tropical Hideaway",
+      "hasMenu": true
+    },
+    {
+      "id": "16513886;entityType=restaurant",
+      "name": "Fiddler, Fifer & Practical Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "19013078;entityType=restaurant",
+      "name": "Lamplight Lounge",
+      "hasMenu": true
+    },
+    {
+      "id": "354303;entityType=restaurant",
+      "name": "Hungry Bear Barbecue Jamboree",
+      "hasMenu": true
+    },
+    {
+      "id": "354117;entityType=restaurant",
+      "name": "Cafe Orleans",
+      "hasMenu": true
+    },
+    {
+      "id": "411954570;entityType=restaurant",
+      "name": "Palm Breeze Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "411983055;entityType=restaurant",
+      "name": "Great Maple Modern American Eatery",
+      "hasMenu": true
+    },
+    {
+      "id": "18516129;entityType=restaurant",
+      "name": "Churro Carts",
+      "hasMenu": false
+    },
+    {
+      "id": "411947320;entityType=restaurant",
+      "name": "Port of San Fransokyo Cervecería",
+      "hasMenu": true
+    },
+    {
+      "id": "368932;entityType=restaurant",
+      "name": "Lucky Fortune Cookery",
+      "hasMenu": true
+    },
+    {
+      "id": "354129;entityType=restaurant",
+      "name": "Carnation Café",
+      "hasMenu": true
+    },
+    {
+      "id": "368928;entityType=restaurant",
+      "name": "Mendocino Terrace",
+      "hasMenu": true
+    },
+    {
+      "id": "354123;entityType=restaurant",
+      "name": "Cappuccino Cart",
+      "hasMenu": true
+    },
+    {
+      "id": "412041188;entityType=restaurant",
+      "name": "The Sketch Pad Café",
+      "hasMenu": true
+    },
+    {
+      "id": "18516135;entityType=restaurant",
+      "name": "Pretzel Carts",
+      "hasMenu": false
+    },
+    {
+      "id": "354405;entityType=restaurant",
+      "name": "Poultry Palace",
+      "hasMenu": true
+    },
+    {
+      "id": "18515597;entityType=restaurant",
+      "name": "Festive Food Marketplace",
+      "hasMenu": false
+    },
+    {
+      "id": "354255;entityType=restaurant",
+      "name": "Gibson Girl Ice Cream Parlor",
+      "hasMenu": true
+    },
+    {
+      "id": "16588263;entityType=restaurant",
+      "name": "Carthay Circle Lounge",
+      "hasMenu": true
+    },
+    {
+      "id": "354498;entityType=restaurant",
+      "name": "The Golden Horseshoe",
+      "hasMenu": true
+    },
+    {
+      "id": "19268345;entityType=restaurant",
+      "name": "Docking Bay 7 Food and Cargo",
+      "hasMenu": true
+    },
+    {
+      "id": "354276;entityType=restaurant",
+      "name": "Hearthstone Lounge",
+      "hasMenu": true
+    },
+    {
+      "id": "19269424;entityType=restaurant",
+      "name": "Black Tap Craft Burgers & Shakes",
+      "hasMenu": true
+    },
+    {
+      "id": "354477;entityType=restaurant",
+      "name": "Studio Catering Co.",
+      "hasMenu": true
+    },
+    {
+      "id": "354135;entityType=restaurant",
+      "name": "Adorable Snowman Frosted Treats",
+      "hasMenu": true
+    },
+    {
+      "id": "354444;entityType=restaurant",
+      "name": "Refreshment Corner",
+      "hasMenu": true
+    },
+    {
+      "id": "411845225;entityType=restaurant",
+      "name": "Good Boy! Grocers",
+      "hasMenu": true
+    },
+    {
+      "id": "354396;entityType=restaurant",
+      "name": "Angry Dogs",
+      "hasMenu": true
+    },
+    {
+      "id": "354450;entityType=restaurant",
+      "name": "River Belle Terrace",
+      "hasMenu": true
+    },
+    {
+      "id": "354483;entityType=restaurant",
+      "name": "Smokejumpers Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "17384492;entityType=restaurant",
+      "name": "Wetzel's Pretzels Cart",
+      "hasMenu": true
+    },
+    {
+      "id": "19343532;entityType=restaurant",
+      "name": "GCH Craftsman Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "354348;entityType=restaurant",
+      "name": "Little Red Wagon",
+      "hasMenu": true
+    },
+    {
+      "id": "411845026;entityType=restaurant",
+      "name": "Café Daisy",
+      "hasMenu": true
+    },
+    {
+      "id": "17759035;entityType=restaurant",
+      "name": "Starbucks®",
+      "hasMenu": true
+    },
+    {
+      "id": "354381;entityType=restaurant",
+      "name": "Napolini Pizzeria",
+      "hasMenu": true
+    },
+    {
+      "id": "19104269;entityType=restaurant",
+      "name": "Ballast Point® Brewing Co.",
+      "hasMenu": true
+    },
+    {
+      "id": "354414;entityType=restaurant",
+      "name": "Plaza Inn",
+      "hasMenu": true
+    },
+    {
+      "id": "19598969;entityType=restaurant",
+      "name": "Blue Ribbon Corn Dog",
+      "hasMenu": true
+    },
+    {
+      "id": "354438;entityType=restaurant",
+      "name": "Rancho del Zocalo Restaurante",
+      "hasMenu": true
+    },
+    {
+      "id": "19139055;entityType=restaurant",
+      "name": "Salt & Straw",
+      "hasMenu": true
+    },
+    {
+      "id": "16486843;entityType=restaurant",
+      "name": "Flo's V8 Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "354516;entityType=restaurant",
+      "name": "Tiki Juice Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "412240316;entityType=restaurant",
+      "name": "Parkside Market Coffee",
+      "hasMenu": true
+    },
+    {
+      "id": "18516131;entityType=restaurant",
+      "name": "Turkey Leg Carts",
+      "hasMenu": false
+    },
+    {
+      "id": "16513928;entityType=restaurant",
+      "name": "Clarabelle's Hand-Scooped Ice Cream",
+      "hasMenu": true
+    },
+    {
+      "id": "19268342;entityType=restaurant",
+      "name": "Kat Saka's Kettle",
+      "hasMenu": true
+    },
+    {
+      "id": "19629820;entityType=restaurant",
+      "name": "Lamplight Lounge - Boardwalk Dining",
+      "hasMenu": true
+    },
+    {
+      "id": "15706677;entityType=restaurant",
+      "name": "Beignets Expressed",
+      "hasMenu": true
+    },
+    {
+      "id": "412550315;entityType=restaurant",
+      "name": "Cathy's Cookies",
+      "hasMenu": true
+    },
+    {
+      "id": "412110504;entityType=restaurant",
+      "name": "Paseo",
+      "hasMenu": true
+    },
+    {
+      "id": "17394022;entityType=restaurant",
+      "name": "Market House",
+      "hasMenu": true
+    },
+    {
+      "id": "412110450;entityType=restaurant",
+      "name": "Tiendita",
+      "hasMenu": true
+    },
+    {
+      "id": "18246297;entityType=restaurant",
+      "name": "Galactic Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "18384059;entityType=restaurant",
+      "name": "Food & Wine Festival Marketplaces",
+      "hasMenu": true
+    },
+    {
+      "id": "412050945;entityType=restaurant",
+      "name": "Small Bytes",
+      "hasMenu": true
+    },
+    {
+      "id": "412240282;entityType=restaurant",
+      "name": "GG's Chicken Shop",
+      "hasMenu": true
+    },
+    {
+      "id": "18735825;entityType=restaurant",
+      "name": "Splitsville Luxury Lanes™ – Dining",
+      "hasMenu": true
+    },
+    {
+      "id": "354462;entityType=restaurant",
+      "name": "Schmoozies!",
+      "hasMenu": true
+    },
+    {
+      "id": "18409951;entityType=restaurant",
+      "name": "Hollywood Lounge",
+      "hasMenu": true
+    },
+    {
+      "id": "19268333;entityType=restaurant",
+      "name": "Ronto Roasters",
+      "hasMenu": true
+    },
+    {
+      "id": "354099;entityType=restaurant",
+      "name": "Blue Bayou Restaurant",
+      "hasMenu": true
+    },
+    {
+      "id": "412145658;entityType=restaurant",
+      "name": "Din Tai Fung",
+      "hasMenu": true
+    },
+    {
+      "id": "354369;entityType=restaurant",
+      "name": "Mint Julep Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "18674905;entityType=restaurant",
+      "name": "Red Rose Taverne",
+      "hasMenu": true
+    },
+    {
+      "id": "18516133;entityType=restaurant",
+      "name": "Lemonade Carts",
+      "hasMenu": false
+    },
+    {
+      "id": "16363584;entityType=restaurant",
+      "name": "Jolly Holiday Bakery Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "354447;entityType=restaurant",
+      "name": "Rita's Turbine Blenders",
+      "hasMenu": true
+    },
+    {
+      "id": "411972544;entityType=restaurant",
+      "name": "Aunt Cass Café",
+      "hasMenu": true
+    },
+    {
+      "id": "18584293;entityType=restaurant",
+      "name": "Kayla's Cake",
+      "hasMenu": true
+    },
+    {
+      "id": "354435;entityType=restaurant",
+      "name": "Jazz Kitchen Coastal Grill & Patio",
+      "hasMenu": true
+    },
+    {
+      "id": "19624444;entityType=restaurant",
+      "name": "Terran Treats",
+      "hasMenu": true
+    },
+    {
+      "id": "426608;entityType=restaurant",
+      "name": "South Seas Traders",
+      "hasMenu": true
+    },
+    {
+      "id": "354084;entityType=restaurant",
+      "name": "Award Wieners",
+      "hasMenu": true
+    },
+    {
+      "id": "411936931;entityType=restaurant",
+      "name": "Tiana’s Palace",
+      "hasMenu": true
+    },
+    {
+      "id": "354492;entityType=restaurant",
+      "name": "The Coffee House",
+      "hasMenu": true
+    },
+    {
+      "id": "369431;entityType=restaurant",
+      "name": "Edelweiss Snacks",
+      "hasMenu": true
+    },
+    {
+      "id": "19624439;entityType=restaurant",
+      "name": "Shawarma Palace",
+      "hasMenu": true
+    },
+    {
+      "id": "354321;entityType=restaurant",
+      "name": "Jamba®",
+      "hasMenu": true
+    },
+    {
+      "id": "19306875;entityType=restaurant",
+      "name": "CrazyShake™ Window by Black Tap",
+      "hasMenu": true
+    },
+    {
+      "id": "354207;entityType=restaurant",
+      "name": "Corn Dog Castle",
+      "hasMenu": true
+    },
+    {
+      "id": "354549;entityType=restaurant",
+      "name": "GCH Craftsman Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "16514114;entityType=restaurant",
+      "name": "Cozy Cone Motel",
+      "hasMenu": true
+    },
+    {
+      "id": "19028067;entityType=restaurant",
+      "name": "Jack-Jack Cookie Num Nums",
+      "hasMenu": true
+    },
+    {
+      "id": "16505450;entityType=restaurant",
+      "name": "Fillmore's Taste-In",
+      "hasMenu": true
+    },
+    {
+      "id": "17301557;entityType=restaurant",
+      "name": "Maurice's Treats",
+      "hasMenu": true
+    },
+    {
+      "id": "354441;entityType=restaurant",
+      "name": "Alien Pizza Planet",
+      "hasMenu": true
+    },
+    {
+      "id": "354474;entityType=restaurant",
+      "name": "Storytellers Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "16514168;entityType=restaurant",
+      "name": "Ghirardelli® Soda Fountain and Chocolate Shop",
+      "hasMenu": true
+    },
+    {
+      "id": "18690683;entityType=restaurant",
+      "name": "Character Dining",
+      "hasMenu": false
+    },
+    {
+      "id": "354555;entityType=restaurant",
+      "name": "Wine Country Trattoria",
+      "hasMenu": true
+    },
+    {
+      "id": "369657;entityType=restaurant",
+      "name": "In-Room Dining at Disneyland Hotel",
+      "hasMenu": true
+    },
+    {
+      "id": "19530853;entityType=restaurant",
+      "name": "Pym Test Kitchen",
+      "hasMenu": true
+    },
+    {
+      "id": "354372;entityType=restaurant",
+      "name": "Napa Rose",
+      "hasMenu": true
+    },
+    {
+      "id": "19268344;entityType=restaurant",
+      "name": "Oga's Cantina at the Disneyland Resort",
+      "hasMenu": true
+    },
+    {
+      "id": "16488171;entityType=restaurant",
+      "name": "Earl of Sandwich®",
+      "hasMenu": true
+    },
+    {
+      "id": "16515009;entityType=restaurant",
+      "name": "Carthay Circle Restaurant",
+      "hasMenu": true
+    },
+    {
+      "id": "19267431;entityType=restaurant",
+      "name": "Milk Stand",
+      "hasMenu": true
+    },
+    {
+      "id": "16027216;entityType=restaurant",
+      "name": "Tangaroa Terrace Tropical Bar & Grill",
+      "hasMenu": true
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "generatedAt": "2026-06-07T12:58:44.986Z",
+  "resortKey": "uor",
+  "resortName": "Universal Orlando Resort",
+  "restaurants": [
+    {
+      "id": "three-broomsticks",
+      "name": "Three Broomsticks™",
+      "hasMenu": true
+    },
+    {
+      "id": "leaky-cauldron",
+      "name": "Leaky Cauldron™",
+      "hasMenu": true
+    },
+    {
+      "id": "louies-italian-restaurant",
+      "name": "Louie's Italian Restaurant",
+      "hasMenu": true
+    },
+    {
+      "id": "mythos-restaurant",
+      "name": "Mythos Restaurant",
+      "hasMenu": true
+    },
+    {
+      "id": "chill-ice-cream",
+      "name": "Chill Ice Cream",
+      "hasMenu": true
+    },
+    {
+      "id": "marvel-character-dinner",
+      "name": "Marvel Character Dinner",
+      "hasMenu": true
+    },
+    {
+      "id": "ale-to-the-chief",
+      "name": "Ale to the Chief",
+      "hasMenu": false
+    },
+    {
+      "id": "avenue-eats",
+      "name": "Avenue Eats",
+      "hasMenu": false
+    },
+    {
+      "id": "backwater-bar",
+      "name": "Backwater Bar",
+      "hasMenu": false
+    },
+    {
+      "id": "bambu",
+      "name": "Bambu",
+      "hasMenu": true
+    },
+    {
+      "id": "blondies",
+      "name": "Blondie's",
+      "hasMenu": true
+    },
+    {
+      "id": "bone-chillin-beverages",
+      "name": "Bone Chillin' Beverages",
+      "hasMenu": false
+    },
+    {
+      "id": "bumblebee-mans-taco-truck",
+      "name": "Bumblebee Man's Taco Truck",
+      "hasMenu": true
+    },
+    {
+      "id": "cafe-4",
+      "name": "Cafe 4™",
+      "hasMenu": true
+    },
+    {
+      "id": "cafe-lair-de-la-sirene",
+      "name": "Café L'air De La Sirène™",
+      "hasMenu": true
+    },
+    {
+      "id": "cafe-la-bamba",
+      "name": "Cafe La Bamba",
+      "hasMenu": false
+    },
+    {
+      "id": "captain-america-diner",
+      "name": "Captain America Diner®",
+      "hasMenu": true
+    },
+    {
+      "id": "cathys-ice-cream",
+      "name": "Cathy's Ice Cream",
+      "hasMenu": false
+    },
+    {
+      "id": "central-park-crepes",
+      "name": "Central Park Crêpes",
+      "hasMenu": false
+    },
+    {
+      "id": "chez-alcatraz",
+      "name": "Chez Alcatraz",
+      "hasMenu": true
+    },
+    {
+      "id": "chillin-charlies-lemon-slush",
+      "name": "Chillin' Charlie's Lemon Slush",
+      "hasMenu": false
+    },
+    {
+      "id": "cinnabon-ioa",
+      "name": "Cinnabon®",
+      "hasMenu": true
+    },
+    {
+      "id": "circus-mcgurkus-cafe-stoo-pendous",
+      "name": "Circus McGurkus Cafe Stoo-pendous™",
+      "hasMenu": true
+    },
+    {
+      "id": "circus-mcgurkus-cafe-stoo-pendous-pick-up",
+      "name": "Circus McGurkus Cafe Stoo-pendous™ Pickup",
+      "hasMenu": false
+    },
+    {
+      "id": "cletus-chicken-shack",
+      "name": "Cletus' Chicken Shack",
+      "hasMenu": false
+    },
+    {
+      "id": "coca-cola-refresh-lounge",
+      "name": "Coca-Cola Refresh Lounge",
+      "hasMenu": false
+    },
+    {
+      "id": "comic-strip-cafe",
+      "name": "Comic Strip Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "confisco-grille",
+      "name": "Confisco Grille™",
+      "hasMenu": true
+    },
+    {
+      "id": "croissant-moon-bakery",
+      "name": "Croissant Moon Bakery",
+      "hasMenu": true
+    },
+    {
+      "id": "dancing-dragons",
+      "name": "Dancing Dragons Boat Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "doc-sugrues-desert-kebab-house",
+      "name": "Doc Sugrue's Desert Kebab House",
+      "hasMenu": true
+    },
+    {
+      "id": "dreamworks-imagination-cafe",
+      "name": "DreamWorks Imagination Café",
+      "hasMenu": true
+    },
+    {
+      "id": "duff-brewery",
+      "name": "Duff Brewery",
+      "hasMenu": false
+    },
+    {
+      "id": "eternelles-elixir-of-refreshment",
+      "name": "Eternelle's Elixir of Refreshment",
+      "hasMenu": false
+    },
+    {
+      "id": "finnegans-bar-grill",
+      "name": "Finnegan's Bar & Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "fire-eaters-grill",
+      "name": "Fire Eater's Grill",
+      "hasMenu": true
+    },
+    {
+      "id": "flaming-moes",
+      "name": "Flaming Moe's",
+      "hasMenu": true
+    },
+    {
+      "id": "florean-fortescues-ice-cream-parlour",
+      "name": "Florean Fortescue's Ice-Cream Parlour",
+      "hasMenu": true
+    },
+    {
+      "id": "freeze-ray-pops",
+      "name": "Freeze Ray Pops",
+      "hasMenu": true
+    },
+    {
+      "id": "green-eggs-and-ham-cafe",
+      "name": "Green Eggs and Ham™ Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "haagen-dazs",
+      "name": "Häagen-Dazs®",
+      "hasMenu": true
+    },
+    {
+      "id": "hogs-head",
+      "name": "Hog's Head™",
+      "hasMenu": false
+    },
+    {
+      "id": "hop-on-pop-ice-cream-shop",
+      "name": "Hop on Pop™ Ice Cream Shop",
+      "hasMenu": true
+    },
+    {
+      "id": "illuminations-minion-cafe",
+      "name": "Illumination's Minion Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "illuminations-minion-cafe-pickup",
+      "name": "Illumination's Minion Cafe Pickup",
+      "hasMenu": false
+    },
+    {
+      "id": "kohola-reef-restaurant-social",
+      "name": "Kohola Reef Restaurant & Social Club",
+      "hasMenu": true
+    },
+    {
+      "id": "krusty-burger",
+      "name": "Krusty Burger",
+      "hasMenu": true
+    },
+    {
+      "id": "kunuku-boat",
+      "name": "Kunuku Boat Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "lagoon-lemonade",
+      "name": "Lagoon Lemonade",
+      "hasMenu": false
+    },
+    {
+      "id": "lard-lad-donuts",
+      "name": "Lard Lad Donuts",
+      "hasMenu": false
+    },
+    {
+      "id": "lisas-teahouse-of-horror",
+      "name": "Lisa's Teahouse of Horror",
+      "hasMenu": false
+    },
+    {
+      "id": "lombards-seafood-grille",
+      "name": "Lombard's Seafood Grille",
+      "hasMenu": true
+    },
+    {
+      "id": "luigis-pizza",
+      "name": "Luigi's Pizza",
+      "hasMenu": true
+    },
+    {
+      "id": "mels-drive-in",
+      "name": "Mel's Drive-In",
+      "hasMenu": true
+    },
+    {
+      "id": "mib-icee",
+      "name": "MIB Icee",
+      "hasMenu": false
+    },
+    {
+      "id": "moes-tavern",
+      "name": "Moe's Tavern",
+      "hasMenu": false
+    },
+    {
+      "id": "moose-juice-goose-juice",
+      "name": "Moose Juice, Goose Juice",
+      "hasMenu": true
+    },
+    {
+      "id": "pizza-predattoria",
+      "name": "Pizza Predattoria",
+      "hasMenu": true
+    },
+    {
+      "id": "pop-a-nana-food-cart",
+      "name": "Pop-A-Nana Popcorn and Drink Cart",
+      "hasMenu": false
+    },
+    {
+      "id": "production-central-food",
+      "name": "Production Central Food",
+      "hasMenu": false
+    },
+    {
+      "id": "richters-burger-co",
+      "name": "Richter's Burger Co.",
+      "hasMenu": true
+    },
+    {
+      "id": "san-francisco-pastry-company",
+      "name": "San Francisco Pastry Company",
+      "hasMenu": true
+    },
+    {
+      "id": "schwabs-pharmacy",
+      "name": "Schwab's Pharmacy",
+      "hasMenu": true
+    },
+    {
+      "id": "starbucks-coffee-usf",
+      "name": "Starbucks®",
+      "hasMenu": false
+    },
+    {
+      "id": "starbucks-coffee-ioa",
+      "name": "Starbucks®",
+      "hasMenu": false
+    },
+    {
+      "id": "super-hero-cotton-candy",
+      "name": "Super Hero Cotton Candy",
+      "hasMenu": false
+    },
+    {
+      "id": "swamp-snacks",
+      "name": "Swamp Snacks",
+      "hasMenu": false
+    },
+    {
+      "id": "the-burger-digs",
+      "name": "The Burger Digs",
+      "hasMenu": true
+    },
+    {
+      "id": "the-feasting-frog",
+      "name": "The Feasting Frog",
+      "hasMenu": true
+    },
+    {
+      "id": "the-fountain-of-fair-fortune",
+      "name": "The Fountain of Fair Fortune",
+      "hasMenu": false
+    },
+    {
+      "id": "the-frying-dutchman",
+      "name": "The Frying Dutchman",
+      "hasMenu": true
+    },
+    {
+      "id": "the-hopping-pot",
+      "name": "The Hopping Pot",
+      "hasMenu": true
+    },
+    {
+      "id": "the-watering-hole",
+      "name": "The Watering Hole™",
+      "hasMenu": true
+    },
+    {
+      "id": "thunder-falls-terrace",
+      "name": "Thunder Falls Terrace",
+      "hasMenu": true
+    },
+    {
+      "id": "today-cafe",
+      "name": "TODAY Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "trolls-treats",
+      "name": "Trolls Treats",
+      "hasMenu": true
+    },
+    {
+      "id": "volcano-bay-premium-seating-dining",
+      "name": "Universal's Volcano Bay Premium Seating Dining",
+      "hasMenu": true
+    },
+    {
+      "id": "whakawaiwai-eats",
+      "name": "Whakawaiwai Eats",
+      "hasMenu": true
+    },
+    {
+      "id": "wimpys",
+      "name": "Wimpy's",
+      "hasMenu": true
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "generatedAt": "2026-06-07T13:14:06.794Z",
+  "resortKey": "ush",
+  "resortName": "Universal Studios Hollywood",
+  "restaurants": [
+    {
+      "id": "bumblebee-mans-taco-truck",
+      "name": "Bumblebee Man's Taco Truck",
+      "hasMenu": true
+    },
+    {
+      "id": "cletus-chicken-shack",
+      "name": "Cletus' Chicken Shack",
+      "hasMenu": true
+    },
+    {
+      "id": "city-snack-shop",
+      "name": "City Snack Shop",
+      "hasMenu": true
+    },
+    {
+      "id": "cocina-mexicana",
+      "name": "Cocina Mexicana",
+      "hasMenu": true
+    },
+    {
+      "id": "despicable-delights",
+      "name": "Despicable Delights",
+      "hasMenu": true
+    },
+    {
+      "id": "duff-brewery-beer-garden",
+      "name": "Duff Brewery Beer Garden",
+      "hasMenu": true
+    },
+    {
+      "id": "french-street-bistro",
+      "name": "French Street Bistro",
+      "hasMenu": true
+    },
+    {
+      "id": "hogs-head",
+      "name": "Hog's Head™",
+      "hasMenu": true
+    },
+    {
+      "id": "hollywood-dine",
+      "name": "Hollywood & Dine",
+      "hasMenu": true
+    },
+    {
+      "id": "isla-nu-bar",
+      "name": "Isla Nu-Bar",
+      "hasMenu": true
+    },
+    {
+      "id": "jurassic-cafe",
+      "name": "Jurassic Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "krusty-burger",
+      "name": "Krusty Burger",
+      "hasMenu": true
+    },
+    {
+      "id": "lard-lad-donuts",
+      "name": "Lard Lad Donuts",
+      "hasMenu": true
+    },
+    {
+      "id": "luigis-pizza",
+      "name": "Luigi's Pizza",
+      "hasMenu": true
+    },
+    {
+      "id": "magic-neep-cart",
+      "name": "Magic Neep™ Cart",
+      "hasMenu": true
+    },
+    {
+      "id": "mels-diner",
+      "name": "Mel's Diner",
+      "hasMenu": true
+    },
+    {
+      "id": "moes-tavern",
+      "name": "Moe's Tavern",
+      "hasMenu": true
+    },
+    {
+      "id": "minion-cafe",
+      "name": "Minion Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "mulligans-irish-pub",
+      "name": "Mulligan's Irish Pub",
+      "hasMenu": true
+    },
+    {
+      "id": "mummy-eats",
+      "name": "Mummy Eats",
+      "hasMenu": true
+    },
+    {
+      "id": "palace-deli-market",
+      "name": "Palace Deli Market",
+      "hasMenu": true
+    },
+    {
+      "id": "panda-express",
+      "name": "Panda Express",
+      "hasMenu": true
+    },
+    {
+      "id": "phineas-q-butterfats-ice-cream",
+      "name": "Phineas Q. Butterfat's Ice Cream",
+      "hasMenu": true
+    },
+    {
+      "id": "power-up-cafe",
+      "name": "Power Up Cafe at Super Nintendo World",
+      "hasMenu": true
+    },
+    {
+      "id": "super-nintendo-world-food-cart",
+      "name": "SUPER NINTENDO WORLD™ Popcorn and Drink Cart",
+      "hasMenu": true
+    },
+    {
+      "id": "starbucks-lower-lot",
+      "name": "Starbucks®",
+      "hasMenu": false
+    },
+    {
+      "id": "starbucks-upper-lot",
+      "name": "Starbucks®",
+      "hasMenu": false
+    },
+    {
+      "id": "studio-cafe",
+      "name": "Studio Cafe",
+      "hasMenu": true
+    },
+    {
+      "id": "studio-scoop",
+      "name": "Studio Scoop",
+      "hasMenu": true
+    },
+    {
+      "id": "suds-mcduffs-hot-dogs",
+      "name": "Suds McDuff's Hot Dogs",
+      "hasMenu": true
+    },
+    {
+      "id": "toadstool-cafe",
+      "name": "Toadstool Cafe™",
+      "hasMenu": true
+    },
+    {
+      "id": "three-broomsticks",
+      "name": "Three Broomsticks™",
+      "hasMenu": true
+    },
+    {
+      "id": "universal-tower-snack-bar",
+      "name": "Universal Tower Snack Bar",
+      "hasMenu": true
+    }
+  ]
+}
