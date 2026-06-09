@@ -1,38 +1,8 @@
 {
-  "generatedAt": "2026-06-07T13:46:06.917Z",
+  "generatedAt": "2026-06-09T19:15:53.036Z",
   "resortKey": "uor",
   "resortName": "Universal Orlando Resort",
   "restaurants": [
-    {
-      "id": "three-broomsticks",
-      "name": "Three Broomsticks™",
-      "hasMenu": true
-    },
-    {
-      "id": "leaky-cauldron",
-      "name": "Leaky Cauldron™",
-      "hasMenu": true
-    },
-    {
-      "id": "louies-italian-restaurant",
-      "name": "Louie's Italian Restaurant",
-      "hasMenu": true
-    },
-    {
-      "id": "mythos-restaurant",
-      "name": "Mythos Restaurant",
-      "hasMenu": true
-    },
-    {
-      "id": "chill-ice-cream",
-      "name": "Chill Ice Cream",
-      "hasMenu": true
-    },
-    {
-      "id": "marvel-character-dinner",
-      "name": "Marvel Character Dinner",
-      "hasMenu": true
-    },
     {
       "id": "ale-to-the-chief",
       "name": "Ale to the Chief",
@@ -74,14 +44,14 @@
       "hasMenu": true
     },
     {
-      "id": "cafe-lair-de-la-sirene",
-      "name": "Café L'air De La Sirène™",
-      "hasMenu": true
-    },
-    {
       "id": "cafe-la-bamba",
       "name": "Cafe La Bamba",
       "hasMenu": false
+    },
+    {
+      "id": "cafe-lair-de-la-sirene",
+      "name": "Café L'air De La Sirène™",
+      "hasMenu": true
     },
     {
       "id": "captain-america-diner",
@@ -101,6 +71,11 @@
     {
       "id": "chez-alcatraz",
       "name": "Chez Alcatraz",
+      "hasMenu": true
+    },
+    {
+      "id": "chill-ice-cream",
+      "name": "Chill Ice Cream",
       "hasMenu": true
     },
     {
@@ -254,6 +229,11 @@
       "hasMenu": false
     },
     {
+      "id": "leaky-cauldron",
+      "name": "Leaky Cauldron™",
+      "hasMenu": true
+    },
+    {
       "id": "lisas-teahouse-of-horror",
       "name": "Lisa's Teahouse of Horror",
       "hasMenu": false
@@ -264,8 +244,18 @@
       "hasMenu": true
     },
     {
+      "id": "louies-italian-restaurant",
+      "name": "Louie's Italian Restaurant",
+      "hasMenu": true
+    },
+    {
       "id": "luigis-pizza",
       "name": "Luigi's Pizza",
+      "hasMenu": true
+    },
+    {
+      "id": "marvel-character-dinner",
+      "name": "Marvel Character Dinner",
       "hasMenu": true
     },
     {
@@ -286,6 +276,11 @@
     {
       "id": "moose-juice-goose-juice",
       "name": "Moose Juice, Goose Juice",
+      "hasMenu": true
+    },
+    {
+      "id": "mythos-restaurant",
+      "name": "Mythos Restaurant",
       "hasMenu": true
     },
     {
@@ -319,12 +314,12 @@
       "hasMenu": true
     },
     {
-      "id": "starbucks-coffee-usf",
+      "id": "starbucks-coffee-ioa",
       "name": "Starbucks®",
       "hasMenu": false
     },
     {
-      "id": "starbucks-coffee-ioa",
+      "id": "starbucks-coffee-usf",
       "name": "Starbucks®",
       "hasMenu": false
     },
@@ -366,6 +361,11 @@
     {
       "id": "the-watering-hole",
       "name": "The Watering Hole™",
+      "hasMenu": true
+    },
+    {
+      "id": "three-broomsticks",
+      "name": "Three Broomsticks™",
       "hasMenu": true
     },
     {
