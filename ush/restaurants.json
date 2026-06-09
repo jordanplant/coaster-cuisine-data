@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-07T13:14:06.794Z",
+  "generatedAt": "2026-06-09T21:25:32.656Z",
   "resortKey": "ush",
   "resortName": "Universal Studios Hollywood",
   "restaurants": [
@@ -9,13 +9,13 @@
       "hasMenu": true
     },
     {
-      "id": "cletus-chicken-shack",
-      "name": "Cletus' Chicken Shack",
+      "id": "city-snack-shop",
+      "name": "City Snack Shop",
       "hasMenu": true
     },
     {
-      "id": "city-snack-shop",
-      "name": "City Snack Shop",
+      "id": "cletus-chicken-shack",
+      "name": "Cletus' Chicken Shack",
       "hasMenu": true
     },
     {
@@ -84,13 +84,13 @@
       "hasMenu": true
     },
     {
-      "id": "moes-tavern",
-      "name": "Moe's Tavern",
+      "id": "minion-cafe",
+      "name": "Minion Cafe",
       "hasMenu": true
     },
     {
-      "id": "minion-cafe",
-      "name": "Minion Cafe",
+      "id": "moes-tavern",
+      "name": "Moe's Tavern",
       "hasMenu": true
     },
     {
@@ -124,11 +124,6 @@
       "hasMenu": true
     },
     {
-      "id": "super-nintendo-world-food-cart",
-      "name": "SUPER NINTENDO WORLD™ Popcorn and Drink Cart",
-      "hasMenu": true
-    },
-    {
       "id": "starbucks-lower-lot",
       "name": "Starbucks®",
       "hasMenu": false
@@ -154,13 +149,18 @@
       "hasMenu": true
     },
     {
-      "id": "toadstool-cafe",
-      "name": "Toadstool Cafe™",
+      "id": "super-nintendo-world-food-cart",
+      "name": "SUPER NINTENDO WORLD™ Popcorn and Drink Cart",
       "hasMenu": true
     },
     {
       "id": "three-broomsticks",
       "name": "Three Broomsticks™",
+      "hasMenu": true
+    },
+    {
+      "id": "toadstool-cafe",
+      "name": "Toadstool Cafe™",
       "hasMenu": true
     },
     {
