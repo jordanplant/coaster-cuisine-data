@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-09T21:24:12.881Z",
+  "generatedAt": "2026-07-01T10:03:52.204Z",
   "resortKey": "dlr",
   "resortName": "Disneyland Resort (California)",
   "restaurants": [
@@ -627,6 +627,11 @@
       "id": "412550315",
       "name": "Cathy's Cookies",
       "hasMenu": true
+    },
+    {
+      "id": "412626655",
+      "name": "Happy Ice",
+      "hasMenu": false
     },
     {
       "id": "424962",

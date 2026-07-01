@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-09T21:24:46.217Z",
+  "generatedAt": "2026-07-01T10:04:26.290Z",
   "resortKey": "uor",
   "resortName": "Universal Orlando Resort",
   "restaurants": [
@@ -131,7 +131,7 @@
     {
       "id": "doc-sugrues-desert-kebab-house",
       "name": "Doc Sugrue's Desert Kebab House",
-      "hasMenu": true
+      "hasMenu": false
     },
     {
       "id": "dreamworks-imagination-cafe",

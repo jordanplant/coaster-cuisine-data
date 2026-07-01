@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-09T21:20:23.788Z",
+  "generatedAt": "2026-07-01T09:59:08.959Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -404,6 +404,11 @@
       "hasMenu": true
     },
     {
+      "id": "18545881",
+      "name": "EPCOT International Festival of the Holidays presented by AdventHealth - Holiday Kitchens",
+      "hasMenu": false
+    },
+    {
       "id": "18617840",
       "name": "Chip 'n' Dale’s Deli at Disney's Palm, Magnolia, and Oak Trail Golf Courses",
       "hasMenu": true
@@ -426,11 +431,6 @@
     {
       "id": "18667615",
       "name": "Wine Bar George – A Restaurant & Bar",
-      "hasMenu": true
-    },
-    {
-      "id": "18676533",
-      "name": "Disney Food Trucks",
       "hasMenu": true
     },
     {
@@ -526,11 +526,6 @@
     {
       "id": "19084067",
       "name": "Wolfgang Puck® Bar & Grill",
-      "hasMenu": true
-    },
-    {
-      "id": "19084738",
-      "name": "4 Rivers Cantina Barbacoa Food Truck",
       "hasMenu": true
     },
     {
@@ -941,7 +936,7 @@
     {
       "id": "412157875",
       "name": "The Odyssey",
-      "hasMenu": false
+      "hasMenu": true
     },
     {
       "id": "412193973",
@@ -999,13 +994,18 @@
       "hasMenu": false
     },
     {
+      "id": "412625985",
+      "name": "Level99",
+      "hasMenu": true
+    },
+    {
       "id": "412628225",
       "name": "FØØD by Swedish Chef",
       "hasMenu": true
     },
     {
       "id": "412635828",
-      "name": "La Poutinerie - Opening July 1",
+      "name": "La Poutinerie—New!",
       "hasMenu": true
     },
     {
@@ -1355,7 +1355,7 @@
     },
     {
       "id": "90001794",
-      "name": "Kringla Bakeri Og Kafe",
+      "name": "Kringla Bakeri Og Kafé",
       "hasMenu": true
     },
     {
@@ -1889,11 +1889,6 @@
       "hasMenu": true
     },
     {
-      "id": "90002672",
-      "name": "Refreshment Port",
-      "hasMenu": true
-    },
-    {
       "id": "90002678",
       "name": "Tony's Town Square Restaurant",
       "hasMenu": true
@@ -1901,11 +1896,6 @@
     {
       "id": "90002686",
       "name": "Tusker House Restaurant",
-      "hasMenu": true
-    },
-    {
-      "id": "90002688",
-      "name": "Westward Ho",
       "hasMenu": true
     },
     {
