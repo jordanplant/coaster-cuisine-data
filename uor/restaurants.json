@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-01T10:04:26.290Z",
+  "generatedAt": "2026-08-01T08:38:34.955Z",
   "resortKey": "uor",
   "resortName": "Universal Orlando Resort",
   "restaurants": [
@@ -371,7 +371,7 @@
     {
       "id": "thunder-falls-terrace",
       "name": "Thunder Falls Terrace",
-      "hasMenu": true
+      "hasMenu": false
     },
     {
       "id": "today-cafe",

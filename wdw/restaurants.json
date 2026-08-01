@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-01T09:59:08.959Z",
+  "generatedAt": "2026-08-01T08:33:27.948Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -990,12 +990,7 @@
     },
     {
       "id": "412554956",
-      "name": "Six Ravens - Coming Soon!",
-      "hasMenu": false
-    },
-    {
-      "id": "412625985",
-      "name": "Level99",
+      "name": "Six Ravens — Coming Soon!",
       "hasMenu": true
     },
     {
