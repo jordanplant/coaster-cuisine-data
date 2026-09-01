@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-01T08:33:27.948Z",
+  "generatedAt": "2026-09-01T11:21:27.402Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -147,6 +147,11 @@
       "id": "17485537",
       "name": "Wetzel's Pretzels Kiosk at Disney Springs West Side",
       "hasMenu": true
+    },
+    {
+      "id": "17498012",
+      "name": "EPCOT International Food & Wine Festival – Global Marketplaces",
+      "hasMenu": false
     },
     {
       "id": "17517004",
@@ -894,6 +899,11 @@
       "hasMenu": true
     },
     {
+      "id": "411901863",
+      "name": "Energy Bytes",
+      "hasMenu": true
+    },
+    {
       "id": "411927951",
       "name": "Rosa Mexicano",
       "hasMenu": true
@@ -925,7 +935,7 @@
     },
     {
       "id": "412126636",
-      "name": "Grab-N-Goof",
+      "name": "Marketplace - Festival Favorites - Opening September 9",
       "hasMenu": true
     },
     {
@@ -935,7 +945,7 @@
     },
     {
       "id": "412157875",
-      "name": "The Odyssey",
+      "name": "Marketplace - Brew-Wing at the Odyssey",
       "hasMenu": true
     },
     {
@@ -990,7 +1000,7 @@
     },
     {
       "id": "412554956",
-      "name": "Six Ravens — Coming Soon!",
+      "name": "Six Ravens — New!",
       "hasMenu": true
     },
     {
@@ -1611,7 +1621,7 @@
     {
       "id": "90002205",
       "name": "Tangierine Café: Flavors of the Medina",
-      "hasMenu": false
+      "hasMenu": true
     },
     {
       "id": "90002209",

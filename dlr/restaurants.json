@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-01T08:37:55.785Z",
+  "generatedAt": "2026-09-01T11:26:24.922Z",
   "resortKey": "dlr",
   "resortName": "Disneyland Resort (California)",
   "restaurants": [
@@ -131,7 +131,7 @@
     {
       "id": "18515597",
       "name": "Festive Food Marketplace",
-      "hasMenu": false
+      "hasMenu": true
     },
     {
       "id": "18516125",
@@ -632,6 +632,11 @@
       "id": "412626655",
       "name": "Happy Ice",
       "hasMenu": false
+    },
+    {
+      "id": "412769077",
+      "name": "Big Boi Lumpia Co.",
+      "hasMenu": true
     },
     {
       "id": "424962",
