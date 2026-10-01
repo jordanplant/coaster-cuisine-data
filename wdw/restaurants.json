@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-01T11:21:27.402Z",
+  "generatedAt": "2026-10-01T12:40:36.839Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "113666",
-      "name": "Frostbite Freddy's Frozen Freshments",
+      "name": "Frostbite Freddy's Frozen Refreshments",
       "hasMenu": true
     },
     {
@@ -529,11 +529,6 @@
       "hasMenu": true
     },
     {
-      "id": "19084067",
-      "name": "Wolfgang Puck® Bar & Grill",
-      "hasMenu": true
-    },
-    {
       "id": "19094230",
       "name": "Centertown Market",
       "hasMenu": true
@@ -611,16 +606,6 @@
     {
       "id": "19317888",
       "name": "Takumi-Tei",
-      "hasMenu": true
-    },
-    {
-      "id": "19378617",
-      "name": "Sunshine Churros at Disney Springs West Side",
-      "hasMenu": true
-    },
-    {
-      "id": "19388973",
-      "name": "Sunshine Churros at Disney Springs Marketplace",
       "hasMenu": true
     },
     {
@@ -935,7 +920,7 @@
     },
     {
       "id": "412126636",
-      "name": "Marketplace - Festival Favorites - Opening September 9",
+      "name": "Marketplace - Festival Favorites",
       "hasMenu": true
     },
     {
@@ -1011,6 +996,11 @@
     {
       "id": "412635828",
       "name": "La Poutinerie—New!",
+      "hasMenu": true
+    },
+    {
+      "id": "412709390",
+      "name": "Hurly-Burly - Opening October 1",
       "hasMenu": true
     },
     {
