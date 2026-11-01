@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-01T12:40:36.839Z",
+  "generatedAt": "2026-11-01T12:53:33.867Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -799,11 +799,6 @@
       "hasMenu": true
     },
     {
-      "id": "247904",
-      "name": "The Diamond Horseshoe",
-      "hasMenu": true
-    },
-    {
       "id": "248573",
       "name": "Rix Sports Bar & Grill",
       "hasMenu": true
@@ -975,7 +970,7 @@
     },
     {
       "id": "412514021",
-      "name": "Breakfast at Wailulu Bar & Grill",
+      "name": "Wailulu Bar & Grill Breakfast",
       "hasMenu": true
     },
     {
@@ -1000,7 +995,7 @@
     },
     {
       "id": "412709390",
-      "name": "Hurly-Burly - Opening October 1",
+      "name": "Hurly-Burly — Now Open!",
       "hasMenu": true
     },
     {

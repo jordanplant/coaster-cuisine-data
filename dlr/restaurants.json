@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-01T12:45:23.325Z",
+  "generatedAt": "2026-11-01T12:57:55.070Z",
   "resortKey": "dlr",
   "resortName": "Disneyland Resort (California)",
   "restaurants": [
@@ -636,6 +636,11 @@
     {
       "id": "412769077",
       "name": "Big Boi Lumpia Co.",
+      "hasMenu": true
+    },
+    {
+      "id": "412862922",
+      "name": "Bountiful Valley Brews - Coming Soon!",
       "hasMenu": true
     },
     {

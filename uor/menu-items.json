@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-01T12:45:59.856Z",
+  "generatedAt": "2026-11-01T12:58:36.594Z",
   "resortKey": "uor",
   "resortName": "Universal Orlando Resort",
-  "rowCount": 1263,
+  "rowCount": 1261,
   "rows": [
     {
       "restaurantId": "bambu",
@@ -10726,36 +10726,6 @@
       "itemName": "Meatball Sub ",
       "description": "meatballs, house-made marinara, Parmesan and provolone cheese",
       "priceAmount": 19.09,
-      "priceType": null,
-      "priceCurrency": "USD"
-    },
-    {
-      "restaurantId": "louies-italian-restaurant",
-      "restaurantName": "Louie's Italian Restaurant",
-      "resortKey": "uor",
-      "location": "Universal Studios Florida",
-      "area": null,
-      "serviceType": null,
-      "mealPeriod": null,
-      "menuGroup": "Salads & Sides",
-      "itemName": "Antipasto Salad",
-      "description": "salami, pepperoni, olives, grape tomatoes, ciliegine mozzarella, pepperoncini, Italian dressing, served with a garlic knot",
-      "priceAmount": 14.99,
-      "priceType": null,
-      "priceCurrency": "USD"
-    },
-    {
-      "restaurantId": "louies-italian-restaurant",
-      "restaurantName": "Louie's Italian Restaurant",
-      "resortKey": "uor",
-      "location": "Universal Studios Florida",
-      "area": null,
-      "serviceType": null,
-      "mealPeriod": null,
-      "menuGroup": "Salads & Sides",
-      "itemName": "Antipasto Salad Combo",
-      "description": "salami, pepperoni, olives, grape tomatoes, ciliegine mozzarella, pepperoncini, Italian dressing, served with a garlic knot and a single serve Coca-Cola Freestyle® cup",
-      "priceAmount": 19.49,
       "priceType": null,
       "priceCurrency": "USD"
     },
