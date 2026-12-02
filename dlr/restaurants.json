@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T12:57:55.070Z",
+  "generatedAt": "2026-12-02T01:23:01.447Z",
   "resortKey": "dlr",
   "resortName": "Disneyland Resort (California)",
   "restaurants": [
@@ -266,6 +266,11 @@
     {
       "id": "19598969",
       "name": "Blue Ribbon Corn Dog",
+      "hasMenu": true
+    },
+    {
+      "id": "19598970",
+      "name": "California Churro near Disney's Pin Traders",
       "hasMenu": true
     },
     {
@@ -544,6 +549,11 @@
       "hasMenu": true
     },
     {
+      "id": "411907240",
+      "name": "California Churro near World of Disney",
+      "hasMenu": true
+    },
+    {
       "id": "411936931",
       "name": "Tiana’s Palace",
       "hasMenu": true
@@ -640,8 +650,13 @@
     },
     {
       "id": "412862922",
-      "name": "Bountiful Valley Brews - Coming Soon!",
+      "name": "Bountiful Valley Brews",
       "hasMenu": true
+    },
+    {
+      "id": "412939807",
+      "name": "BOPO GO! – Coming Soon!",
+      "hasMenu": false
     },
     {
       "id": "424962",

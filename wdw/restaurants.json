@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-01T12:53:33.867Z",
+  "generatedAt": "2026-12-02T01:20:11.561Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
     {
       "id": "108856",
       "name": "Kimonos Lounge",
-      "hasMenu": false
+      "hasMenu": true
     },
     {
       "id": "108863",
@@ -457,11 +457,6 @@
       "id": "18710180",
       "name": "Centertown Market Grab & Go",
       "hasMenu": true
-    },
-    {
-      "id": "18722206",
-      "name": "Dining Plans Overview",
-      "hasMenu": false
     },
     {
       "id": "18733814",
@@ -915,7 +910,7 @@
     },
     {
       "id": "412126636",
-      "name": "Marketplace - Festival Favorites",
+      "name": "Holiday Kitchen - Season’s Eatings",
       "hasMenu": true
     },
     {
@@ -925,7 +920,7 @@
     },
     {
       "id": "412157875",
-      "name": "Marketplace - Brew-Wing at the Odyssey",
+      "name": "Holiday Kitchen - Holiday Hearth Desserts",
       "hasMenu": true
     },
     {
@@ -1331,7 +1326,7 @@
     {
       "id": "90001784",
       "name": "Kimonos",
-      "hasMenu": false
+      "hasMenu": true
     },
     {
       "id": "90001786",
