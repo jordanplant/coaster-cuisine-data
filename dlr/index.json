@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-26T18:15:45.757Z",
+  "resortKey": "dlr",
+  "resortName": "Disneyland Resort (California)",
+  "files": [
+    {
+      "path": "parks/california-adventure.json",
+      "slug": "california-adventure",
+      "name": "Disney California Adventure Park",
+      "type": "park",
+      "status": "available",
+      "itemCount": 2446,
+      "lastUpdated": "2026-12-26T18:15:45.757Z"
+    },
+    {
+      "path": "parks/disneyland-park.json",
+      "slug": "disneyland-park",
+      "name": "Disneyland Park",
+      "type": "park",
+      "status": "available",
+      "itemCount": 2232,
+      "lastUpdated": "2026-12-26T18:15:45.757Z"
+    },
+    {
+      "path": "hotels/disneyland-hotel.json",
+      "slug": "disneyland-hotel",
+      "name": "Disneyland Hotel",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1029,
+      "lastUpdated": "2026-12-26T18:15:45.757Z"
+    },
+    {
+      "path": "hotels/grand-californian.json",
+      "slug": "grand-californian",
+      "name": "Disney's Grand Californian Hotel & Spa",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 813,
+      "lastUpdated": "2026-12-26T18:15:45.757Z"
+    },
+    {
+      "path": "hotels/pixar-place.json",
+      "slug": "pixar-place",
+      "name": "Pixar Place Hotel",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 380,
+      "lastUpdated": "2026-12-26T18:15:45.757Z"
+    },
+    {
+      "path": "other/downtown-disney-district.json",
+      "slug": "downtown-disney-district",
+      "name": "Downtown Disney District",
+      "type": "other",
+      "status": "available",
+      "itemCount": 2205,
+      "lastUpdated": "2026-12-26T18:15:45.757Z"
+    }
+  ]
+}

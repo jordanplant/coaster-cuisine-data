@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-26T18:16:22.151Z",
+  "resortKey": "uor",
+  "resortName": "Universal Orlando Resort",
+  "files": [
+    {
+      "path": null,
+      "slug": "epic-universe",
+      "name": "Universal Epic Universe",
+      "type": "park",
+      "status": "unavailable",
+      "itemCount": 0,
+      "lastUpdated": null
+    },
+    {
+      "path": "parks/islands-of-adventure.json",
+      "slug": "islands-of-adventure",
+      "name": "Universal Islands of Adventure",
+      "type": "park",
+      "status": "available",
+      "itemCount": 565,
+      "lastUpdated": "2026-12-26T18:16:22.151Z"
+    },
+    {
+      "path": "parks/universal-studios-florida.json",
+      "slug": "universal-studios-florida",
+      "name": "Universal Studios Florida",
+      "type": "park",
+      "status": "available",
+      "itemCount": 535,
+      "lastUpdated": "2026-12-26T18:16:22.151Z"
+    },
+    {
+      "path": "other/volcano-bay.json",
+      "slug": "volcano-bay",
+      "name": "Universal Volcano Bay",
+      "type": "other",
+      "status": "available",
+      "itemCount": 176,
+      "lastUpdated": "2026-12-26T18:16:22.151Z"
+    }
+  ]
+}

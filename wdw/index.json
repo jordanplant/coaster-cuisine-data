@@ -1,0 +1,259 @@
+{
+  "generatedAt": "2026-12-26T18:12:50.941Z",
+  "resortKey": "wdw",
+  "resortName": "Walt Disney World",
+  "files": [
+    {
+      "path": "parks/animal-kingdom.json",
+      "slug": "animal-kingdom",
+      "name": "Disney's Animal Kingdom Theme Park",
+      "type": "park",
+      "status": "available",
+      "itemCount": 1887,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "parks/epcot.json",
+      "slug": "epcot",
+      "name": "EPCOT",
+      "type": "park",
+      "status": "available",
+      "itemCount": 3786,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "parks/hollywood-studios.json",
+      "slug": "hollywood-studios",
+      "name": "Disney's Hollywood Studios",
+      "type": "park",
+      "status": "available",
+      "itemCount": 2549,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "parks/magic-kingdom.json",
+      "slug": "magic-kingdom",
+      "name": "Magic Kingdom Park",
+      "type": "park",
+      "status": "available",
+      "itemCount": 2006,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/all-star.json",
+      "slug": "all-star",
+      "name": "Disney's All-Star Resorts",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1781,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/animal-kingdom-lodge.json",
+      "slug": "animal-kingdom-lodge",
+      "name": "Disney's Animal Kingdom Lodge",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1731,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/art-of-animation.json",
+      "slug": "art-of-animation",
+      "name": "Disney's Art of Animation Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 674,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/boardwalk.json",
+      "slug": "boardwalk",
+      "name": "Disney's BoardWalk Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1511,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/caribbean-beach.json",
+      "slug": "caribbean-beach",
+      "name": "Disney's Caribbean Beach Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1139,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/contemporary.json",
+      "slug": "contemporary",
+      "name": "Disney's Contemporary Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1370,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/coronado-springs.json",
+      "slug": "coronado-springs",
+      "name": "Disney's Coronado Springs Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1077,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/fort-wilderness.json",
+      "slug": "fort-wilderness",
+      "name": "Disney's Fort Wilderness Resort & Campground",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 450,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/four-seasons-resort-orlando.json",
+      "slug": "four-seasons-resort-orlando",
+      "name": "Four Seasons Resort Orlando at Walt Disney World Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 264,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/grand-floridian.json",
+      "slug": "grand-floridian",
+      "name": "Disney's Grand Floridian Resort & Spa",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 2199,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/old-key-west.json",
+      "slug": "old-key-west",
+      "name": "Disney's Old Key West Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 524,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/polynesian-village.json",
+      "slug": "polynesian-village",
+      "name": "Disney's Polynesian Village Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1564,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/pop-century.json",
+      "slug": "pop-century",
+      "name": "Disney's Pop Century Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1001,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/port-orleans.json",
+      "slug": "port-orleans",
+      "name": "Disney's Port Orleans Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1378,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/riviera.json",
+      "slug": "riviera",
+      "name": "Disney's Riviera Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1173,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/saratoga-springs.json",
+      "slug": "saratoga-springs",
+      "name": "Disney's Saratoga Springs Resort & Spa",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1101,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/swan-and-dolphin.json",
+      "slug": "swan-and-dolphin",
+      "name": "Walt Disney World Swan and Dolphin Hotels",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 2138,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/vero-beach.json",
+      "slug": "vero-beach",
+      "name": "Disney's Vero Beach Resort",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 161,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/wilderness-lodge.json",
+      "slug": "wilderness-lodge",
+      "name": "Disney's Wilderness Lodge",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1188,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "hotels/yacht-and-beach-club.json",
+      "slug": "yacht-and-beach-club",
+      "name": "Disney's Yacht and Beach Club Resorts",
+      "type": "hotel",
+      "status": "available",
+      "itemCount": 1817,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "other/blizzard-beach-water-park.json",
+      "slug": "blizzard-beach-water-park",
+      "name": "Disney's Blizzard Beach Water Park",
+      "type": "other",
+      "status": "available",
+      "itemCount": 172,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "other/disney-springs.json",
+      "slug": "disney-springs",
+      "name": "Disney Springs",
+      "type": "other",
+      "status": "available",
+      "itemCount": 8587,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "other/espn-wide-world-of-sports-complex.json",
+      "slug": "espn-wide-world-of-sports-complex",
+      "name": "ESPN Wide World of Sports Complex",
+      "type": "other",
+      "status": "available",
+      "itemCount": 18,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    },
+    {
+      "path": "other/typhoon-lagoon-water-park.json",
+      "slug": "typhoon-lagoon-water-park",
+      "name": "Disney's Typhoon Lagoon Water Park",
+      "type": "other",
+      "status": "available",
+      "itemCount": 198,
+      "lastUpdated": "2026-12-26T18:12:50.941Z"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-26T18:16:42.007Z",
+  "resortKey": "ush",
+  "resortName": "Universal Studios Hollywood",
+  "files": [
+    {
+      "path": "parks/universal-studios-hollywood.json",
+      "slug": "universal-studios-hollywood",
+      "name": "Universal Studios Hollywood",
+      "type": "park",
+      "status": "available",
+      "itemCount": 1229,
+      "lastUpdated": "2026-12-26T18:16:42.007Z"
+    }
+  ]
+}
