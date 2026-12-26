@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:20:11.561Z",
+  "generatedAt": "2026-12-26T15:02:52.751Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -729,11 +729,6 @@
       "hasMenu": true
     },
     {
-      "id": "19636764",
-      "name": "Scat Cat's Club - Café",
-      "hasMenu": true
-    },
-    {
       "id": "214152",
       "name": "Backstretch Pool Bar",
       "hasMenu": true
@@ -991,6 +986,11 @@
     {
       "id": "412709390",
       "name": "Hurly-Burly — Now Open!",
+      "hasMenu": true
+    },
+    {
+      "id": "412984003",
+      "name": "The Beignet Café - Now Open!",
       "hasMenu": true
     },
     {
@@ -1856,11 +1856,6 @@
     {
       "id": "90002660",
       "name": "The Crystal Palace",
-      "hasMenu": true
-    },
-    {
-      "id": "90002664",
-      "name": "The Lunching Pad",
       "hasMenu": true
     },
     {

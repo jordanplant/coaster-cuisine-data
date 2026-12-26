@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:23:01.447Z",
+  "generatedAt": "2026-12-26T15:05:56.968Z",
   "resortKey": "dlr",
   "resortName": "Disneyland Resort (California)",
   "restaurants": [
@@ -371,7 +371,7 @@
     {
       "id": "354348",
       "name": "Little Red Wagon",
-      "hasMenu": true
+      "hasMenu": false
     },
     {
       "id": "354369",
