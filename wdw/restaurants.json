@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:12:50.941Z",
+  "generatedAt": "2027-01-01T14:41:00.562Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "restaurants": [
@@ -407,11 +407,6 @@
       "id": "18475350",
       "name": "Planet Hollywood®",
       "hasMenu": true
-    },
-    {
-      "id": "18545881",
-      "name": "EPCOT International Festival of the Holidays presented by AdventHealth - Holiday Kitchens",
-      "hasMenu": false
     },
     {
       "id": "18617840",
@@ -899,13 +894,18 @@
       "hasMenu": true
     },
     {
+      "id": "412059959",
+      "name": "EPCOT International Festival of the Arts – Allergy-Friendly Options at Food Studios",
+      "hasMenu": true
+    },
+    {
       "id": "412126426",
       "name": "Ice Cold Hydraulics",
       "hasMenu": true
     },
     {
       "id": "412126636",
-      "name": "Holiday Kitchen - Season’s Eatings",
+      "name": "Food Studio – Opening Bites",
       "hasMenu": true
     },
     {
@@ -915,7 +915,7 @@
     },
     {
       "id": "412157875",
-      "name": "Holiday Kitchen - Holiday Hearth Desserts",
+      "name": "The Odyssey",
       "hasMenu": true
     },
     {

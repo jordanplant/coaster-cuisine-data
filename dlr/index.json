@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:15:45.757Z",
+  "generatedAt": "2027-01-01T14:44:07.279Z",
   "resortKey": "dlr",
   "resortName": "Disneyland Resort (California)",
   "files": [
@@ -10,7 +10,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 2446,
-      "lastUpdated": "2026-12-26T18:15:45.757Z"
+      "lastUpdated": "2027-01-01T14:44:07.279Z"
     },
     {
       "path": "parks/disneyland-park.json",
@@ -19,7 +19,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 2232,
-      "lastUpdated": "2026-12-26T18:15:45.757Z"
+      "lastUpdated": "2027-01-01T14:44:07.279Z"
     },
     {
       "path": "hotels/disneyland-hotel.json",
@@ -28,7 +28,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1029,
-      "lastUpdated": "2026-12-26T18:15:45.757Z"
+      "lastUpdated": "2027-01-01T14:44:07.279Z"
     },
     {
       "path": "hotels/grand-californian.json",
@@ -37,7 +37,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 813,
-      "lastUpdated": "2026-12-26T18:15:45.757Z"
+      "lastUpdated": "2027-01-01T14:44:07.279Z"
     },
     {
       "path": "hotels/pixar-place.json",
@@ -46,7 +46,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 380,
-      "lastUpdated": "2026-12-26T18:15:45.757Z"
+      "lastUpdated": "2027-01-01T14:44:07.279Z"
     },
     {
       "path": "other/downtown-disney-district.json",
@@ -55,7 +55,7 @@
       "type": "other",
       "status": "available",
       "itemCount": 2205,
-      "lastUpdated": "2026-12-26T18:15:45.757Z"
+      "lastUpdated": "2027-01-01T14:44:07.279Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:16:22.151Z",
+  "generatedAt": "2027-01-01T14:44:37.881Z",
   "resortKey": "uor",
   "resortName": "Universal Orlando Resort",
   "files": [
@@ -19,7 +19,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 565,
-      "lastUpdated": "2026-12-26T18:16:22.151Z"
+      "lastUpdated": "2027-01-01T14:44:37.881Z"
     },
     {
       "path": "parks/universal-studios-florida.json",
@@ -28,7 +28,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 535,
-      "lastUpdated": "2026-12-26T18:16:22.151Z"
+      "lastUpdated": "2027-01-01T14:44:37.881Z"
     },
     {
       "path": "other/volcano-bay.json",
@@ -37,7 +37,7 @@
       "type": "other",
       "status": "available",
       "itemCount": 176,
-      "lastUpdated": "2026-12-26T18:16:22.151Z"
+      "lastUpdated": "2027-01-01T14:44:37.881Z"
     }
   ]
 }

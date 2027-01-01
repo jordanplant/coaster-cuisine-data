@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:12:50.941Z",
+  "generatedAt": "2027-01-01T14:41:00.562Z",
   "resortKey": "wdw",
   "resortName": "Walt Disney World",
   "files": [
@@ -10,7 +10,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 1887,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "parks/epcot.json",
@@ -18,8 +18,8 @@
       "name": "EPCOT",
       "type": "park",
       "status": "available",
-      "itemCount": 3786,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "itemCount": 3830,
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "parks/hollywood-studios.json",
@@ -28,7 +28,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 2549,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "parks/magic-kingdom.json",
@@ -37,7 +37,7 @@
       "type": "park",
       "status": "available",
       "itemCount": 2006,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/all-star.json",
@@ -46,7 +46,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1781,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/animal-kingdom-lodge.json",
@@ -55,7 +55,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1731,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/art-of-animation.json",
@@ -64,7 +64,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 674,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/boardwalk.json",
@@ -73,7 +73,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1511,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/caribbean-beach.json",
@@ -82,7 +82,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1139,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/contemporary.json",
@@ -91,7 +91,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1370,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/coronado-springs.json",
@@ -100,7 +100,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1077,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/fort-wilderness.json",
@@ -108,8 +108,8 @@
       "name": "Disney's Fort Wilderness Resort & Campground",
       "type": "hotel",
       "status": "available",
-      "itemCount": 450,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "itemCount": 449,
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/four-seasons-resort-orlando.json",
@@ -118,7 +118,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 264,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/grand-floridian.json",
@@ -127,7 +127,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 2199,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/old-key-west.json",
@@ -135,8 +135,8 @@
       "name": "Disney's Old Key West Resort",
       "type": "hotel",
       "status": "available",
-      "itemCount": 524,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "itemCount": 526,
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/polynesian-village.json",
@@ -145,7 +145,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1564,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/pop-century.json",
@@ -154,7 +154,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1001,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/port-orleans.json",
@@ -163,7 +163,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1378,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/riviera.json",
@@ -171,8 +171,8 @@
       "name": "Disney's Riviera Resort",
       "type": "hotel",
       "status": "available",
-      "itemCount": 1173,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "itemCount": 1180,
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/saratoga-springs.json",
@@ -181,7 +181,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1101,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/swan-and-dolphin.json",
@@ -190,7 +190,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 2138,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/vero-beach.json",
@@ -199,7 +199,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 161,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/wilderness-lodge.json",
@@ -207,8 +207,8 @@
       "name": "Disney's Wilderness Lodge",
       "type": "hotel",
       "status": "available",
-      "itemCount": 1188,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "itemCount": 1189,
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "hotels/yacht-and-beach-club.json",
@@ -217,7 +217,7 @@
       "type": "hotel",
       "status": "available",
       "itemCount": 1817,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "other/blizzard-beach-water-park.json",
@@ -226,7 +226,7 @@
       "type": "other",
       "status": "available",
       "itemCount": 172,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "other/disney-springs.json",
@@ -235,7 +235,7 @@
       "type": "other",
       "status": "available",
       "itemCount": 8587,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "other/espn-wide-world-of-sports-complex.json",
@@ -244,7 +244,7 @@
       "type": "other",
       "status": "available",
       "itemCount": 18,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     },
     {
       "path": "other/typhoon-lagoon-water-park.json",
@@ -253,7 +253,7 @@
       "type": "other",
       "status": "available",
       "itemCount": 198,
-      "lastUpdated": "2026-12-26T18:12:50.941Z"
+      "lastUpdated": "2027-01-01T14:41:00.562Z"
     }
   ]
 }
